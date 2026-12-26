@@ -1,4 +1,4 @@
-"""Phase 6: prove that the same seed gives byte-identical output.
+"""Prove that the same seed gives byte-identical output.
 
 What it does (all through the documented CLIs, in temporary directories):
   1. python -m yottaflex.generate  --seed S   -> run A
@@ -13,6 +13,7 @@ Usage:
   python scripts/repro_check.py --n-employees 10000 --label full --compare-committed data/full
   python scripts/repro_check.py --n-employees 500 --label starter --with-model
 """
+
 from __future__ import annotations
 
 import argparse
